@@ -1,0 +1,10 @@
+<div class="container">
+  <div class="row">
+    <div class="col-sm-6">
+<app-productform (addcustomevent)="onpushevent($event)"></app-productform>
+    </div>
+    <div class="col-sm-6">
+<app-productcard [productinfo]="productArray"></app-productcard>
+    </div>
+  </div>
+</div>

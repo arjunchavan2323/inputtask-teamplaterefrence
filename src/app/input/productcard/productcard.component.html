@@ -1,0 +1,20 @@
+<table class="table table-bordred">
+    <thead>
+        <tr>
+            <th>sr no</th>
+            <th>first name</th>
+            <th>second name</th>
+            <th>email name</th>
+            <th>birth age</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let pass of productinfo;index as i">
+            <td>{{i+1}}</td>
+            <td>{{pass.pname}}</td>
+            <td>{{pass.lname}}</td>
+            <td>{{pass.email}}</td>
+            <td>{{pass.age}}</td>
+        </tr>
+    </tbody>
+</table>

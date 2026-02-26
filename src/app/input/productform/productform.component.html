@@ -1,0 +1,21 @@
+<div class="form-group">
+    <label for="pname">pname</label>
+    <input type="text" class="form-control" #pname>
+</div>
+
+<div class="form-group">
+    <label for="lname">lname</label>
+    <input type="text" class="form-control" #lname>
+</div>
+
+<div class="form-group">
+    <label for="email">email</label>
+    <input type="text" class="form-control" #email>
+</div>
+<div class="form-group">
+    <label for="age">age</label>
+    <input type="text" class="form-control" #age>
+</div>
+<div class="text-right">
+    <button class="btn btn-primary" (click)="onsubmitbtn(pname, lname, email, age)">submit</button>
+</div>
